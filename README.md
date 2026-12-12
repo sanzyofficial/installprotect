@@ -123,6 +123,6 @@ Script ini dibuat untuk kebutuhan pribadi dan tidak berafiliasi dengan Pterodact
 
 <div align="center">
 
-**Dibuat oleh <Sanzyofficial>**
+**Dibuat oleh Sanzy Official**
 
 </div>
