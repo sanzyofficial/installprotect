@@ -83,25 +83,14 @@ cp -r /var/www/pterodactyl /var/www/pterodactyl-backup
 mysqldump -u root panel > panel-backup.sql
 
 # Pasang
-bash <(curl -s https://raw.githubusercontent.com/<username>/<repo>/main/installmaster.sh)
+bash
+https://raw.githubusercontent.com/sanzyofficial/installprotect/refs/heads/main/install.sh
 ```
 
 Script akan membuat file proteksi, menjalankan migrasi, mengisi role bawaan, lalu membersihkan cache.
 
 ---
-
-## ⚙️ Konfigurasi
-
-Atur ID Admin Utama di `config/pterodactyl.php`:
-
-```php
-'main_admin_id' => 1,
-```
-
-Lalu jalankan:
-
-```bash
-cd /var/www/pterodactyl && php artisan config:clear
+ artisan config:clear
 ```
 
 ---
