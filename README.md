@@ -117,9 +117,12 @@ Karena Sanzy Protect menimpa file inti, **update Pterodactyl bisa menghapus prot
 Script ini dibuat untuk kebutuhan pribadi dan tidak berafiliasi dengan Pterodactyl. Gunakan dengan risiko sendiri dan selalu simpan backup.
 
 ---
+> **📞 Bantuan & Dukungan**<br>
+> Punya pertanyaan? Menemukan bug/eror? Jangan ragu untuk menghubungi saya. Gunakan script ini dengan bijak!
+- Telegram Chat: [HUBUNGI ADMIN](https://t.me/Sanzyoffc)
 
 <div align="center">
 
-**Dibuat oleh <Sanzy official>** · Butuh bantuan? Hubungi <@Sanzyoffc>
+**Dibuat oleh <Sanzyofficial>**
 
 </div>
